@@ -12,3 +12,24 @@ SQL NEDİR? SQL, verileri yönetmek ve tasarlamak için kullanılan bir dildir. 
 
 PL/SQL NEDİR? PL/SQL, Oracle tarafından geliştirilen Oracle veritabanı sistemlerine özel dildir. Oracle veri tabanı sistemlerinde tetikleyici ve Saklı yordam yazmak üzere geliştirilmiş temel sql komutlarının yanında 
 
+3)Veritabaninda normalizasyon nedir? 1, 2 ve 3 tip normalizasyon nedir ornekle aciklar misin?
+
+Cevap: Tablo ve Bileşenleridir
+
+Tablo : Konuya ait verilerin tutulduğu satır ve sütunlardan oluşan ve İlişkili bilgilerin mantıksal olarak gruplanıp tutulduğu yapıdır.
+
+Kayıt: Tablodaki satırlara denir.
+
+Birinci anahtar: Tablodaki benzersiz kayıtlar elde etmemizi sağlayan sütuna denir.
+
+Yabancı anahtar: Bir tabloda benzersiz kayıt oluşturmayı sağlayan sütunun diğer tabloda bir sütun olarak bulunma haline denir.
+
+1NF: Tekrarlanan sütun gruplarını ortadan kaldırmak
+
+Kompozit olarak birincil anahtar oluşturmak
+
+2NF: Anahtar özelliğine sahip olmayan tüm sütunlar birincil anahtara tam bağımlı olmalı
+
+Buna göre tablolar bölünmeli
+
+3NF: Kısmi bağımlılık tamamen ortadan kaldırılmalı.
