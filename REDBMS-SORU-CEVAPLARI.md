@@ -33,3 +33,5 @@ Kompozit olarak birincil anahtar oluşturmak
 Buna göre tablolar bölünmeli
 
 3NF: Kısmi bağımlılık tamamen ortadan kaldırılmalı.
+ 
+KAYNAKÇA :https://www.yazilimkodlama.com/sql-server-2/normalizasyon-kurallari/
