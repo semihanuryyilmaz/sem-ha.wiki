@@ -5,7 +5,8 @@ semiha instagramdan kamile istek atar kamil isteği kabul eder  artık semiha ka
 
  2) indis aramalarının gerekli olduğu veritabanı tipi hangisidir?
 
-Cevap:  indissiz yakınlık  sağlayan bir veri saklama sistemidir. Bu tanıma göre, her öğe  yakın olduğu öğeye doğrudan bir işaretçi  içerir ve indis aramaları  gereksizdir. Herhangi bir graph tutabilen genel graph veritabanları, “ağ veritabanları” ve “triplestores” gibi özelleştirilmiş graph veri tabanlarından farklıdır.
+Cevap:  Indexleme yöntemi olması durumunda SQL server önce bir indeks olup olmadığına bakar. Olması durumunda sorgunun daha hızlı çalışması söz konusudur. Tıpkı bir kitap gibi, bir kitabın indeks bölümünden arama yaparsınız ve istediğiniz kısmın sayfasını buradan daha hızlı bulursunuz. Eğer bir indeks yapısı olmazsa bir kitapta aradığınızı bulmak için tüm kitabı incelersiniz. 
+KAYNAKÇA:https://www.ismailgursoy.com.tr/index-nedir-ne-ise-yarar/
 
 3)- Graph teorisi nedir?
 
@@ -13,7 +14,9 @@ Cevap: Graph veri tabanı çizge kurumına (GRAPH TEORİ) dayalıdır ve düğü
 
 4)"Düğümler insan, iş, hesap gibi takip edilmek istenen varlıkları (entity) temsil eder."  yazmissin, ne yani mesela Ders Veritabaninda Matematik dersi bir dugum olamaz mi? olur ise neden? olmaz ise neden?
 
-Cevap : aralarında bir özelik benzerliği var ise olur onları bağlayan bir kenar olması lazım veritabını ile matematik dersinin arasında bağlantılı bir kenar(çizgi)varsa düğüm olur.
+Cevap : Aynı türden benzer varlıkların oluşturulduğu kümeye ise varlık kümesi (entity set) adı
+verilmektedir yani o zaman entiy set adı alıntda veritabanı ve matematik benzer dersler olmadığı için bir düğüm olmaz (kendi düşüncem bu yönde  net bir şey bulamadım)
+
 
 5)AllegroDb taniminda yazan RDF ne demek?
 
@@ -28,11 +31,9 @@ Cevap : Persistence:  EntityManagerFactory  arayüzünü elde etmek için statik
 
 KAYNAK : https://www.kadinyazilimci.com/java-persistence-api-jpa-1/
 
-7) Seyirsel sorgu ne demek ornekle aciklar misin?
+7) seyirsel sorgu ne demek ornekle aciklar misin?
 
-Cevap yok 
-
-
+Cevap yok
 
 
 
